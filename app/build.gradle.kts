@@ -75,7 +75,7 @@ android {
         warningsAsErrors = true
         abortOnError = true
         // A release published elsewhere is not a defect here: report it, do not fail.
-        informational += setOf("AndroidGradlePluginVersion", "GradleDependency")
+        informational += setOf("AndroidGradlePluginVersion", "GradleDependency", "NewerVersionAvailable")
     }
     packaging {
         resources {
