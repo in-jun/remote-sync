@@ -74,6 +74,8 @@ android {
         // Warnings are defects: fail the build instead of accumulating a report.
         warningsAsErrors = true
         abortOnError = true
+        // A release published elsewhere is not a defect here: report it, do not fail.
+        informational += setOf("AndroidGradlePluginVersion", "GradleDependency")
     }
     packaging {
         resources {
